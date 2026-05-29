@@ -1,6 +1,6 @@
 APP_NAME=Laravel
 APP_ENV=local
-APP_KEY=base64:/zuwHUQUmbG0r0EjoJwpwsmO2JTodUOVFq1plNQwlTY=
+APP_KEY=
 APP_DEBUG=false
 APP_URL=http://localhost
 
