@@ -398,10 +398,30 @@ $(document).ready(function() {
         }
     }
 
+document.addEventListener("DOMContentLoaded", function () {
+    const chatToggleOverlay = document.getElementById("chat-toggle-overlay"); // Change this
+    const chatPopup = document.getElementById("chat-popup");
+    const closeChat = document.getElementById("close-chat");
+
+    if (chatToggleOverlay && chatPopup) {
+        chatToggleOverlay.addEventListener("click", function () { // Change this
+            chatPopup.style.display = "flex";
+        });
+    }
+
+    if (closeChat && chatPopup) {
+        closeChat.addEventListener("click", function () {
+            chatPopup.style.display = "none";
+        });
+    }
+});
     //------- Mailchimp js --------//  
 
     $(document).ready(function() {
         $('#mc_embed_signup').find('form').ajaxChimp();
     });
-
+    
+$(window).on('load', function () {
+        $('#preloader').fadeOut(500);
+    });
 });

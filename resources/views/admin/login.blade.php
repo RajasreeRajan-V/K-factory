@@ -62,7 +62,7 @@
                         </div>
                 
                         <div class="position-relative">
-                            <img src="img/logo.jpg" class="img-fluid rounded shadow-lg" alt="K Factory Image 2"
+                            <img src="img/logo-k-factory.png" class="img-fluid rounded shadow-lg" alt="K Factory Image 2"
                                 style="max-height: 300px; width: auto; transform: rotate(2deg); 
                                        box-shadow: 0 10px 30px rgba(0,0,0,0.3); transition: transform 0.3s;">
                             <div style="position:absolute; top:0; left:0; width:100%; height:100%; 
@@ -77,7 +77,7 @@
                     <div class="card-body p-5">
 
                         <div class="text-center mb-5">
-                            <img src="img/logo.jpg" alt="K Factory Logo"
+                            <img src="img/logo-k-factory.png" alt="K Factory Logo"
                                 style="height:50px; width:50px; margin-right:10px; vertical-align:middle; border-radius:50%; object-fit:cover; border:2px solid #96004B; box-shadow:0 2px 6px rgba(0,0,0,0.2);">
                             <span style="font-size:1.8rem; font-weight:700;" class="primary-color">
                                 Welcome to K-Factory

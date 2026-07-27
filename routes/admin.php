@@ -9,7 +9,7 @@ use App\Http\Controllers\Admin\ServiceController;
 use App\Http\Controllers\Admin\FeatureController;
 use App\Http\Controllers\Admin\AdvertisementController;
 use App\Http\Controllers\Admin\ContactsUsController;
-
+use App\Http\Controllers\Admin\ProductController;
 
 use Illuminate\Support\Facades\Route;
 
@@ -30,6 +30,8 @@ Route::name('admin.')->group(function () {
         Route::post('/contactUs/reply', [ContactsUsController::class, 'reply'])->name('contactUs.reply');
         // Add logout route (optional)
         Route::post("/logout", [LoginController::class,'logout'])->name('logout');
+
+        Route::resource("/products", ProductController::class);
     });
 
 });

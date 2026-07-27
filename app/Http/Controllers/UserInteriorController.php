@@ -2,13 +2,15 @@
 
 namespace App\Http\Controllers;
 
+use Illuminate\Http\Request;
 use App\Models\Advertisement;
 use App\Models\Service;
 use App\Models\Feature;
 use App\Models\Gallery;
 use App\Models\AboutUs;
-use App\Http\Requests\StoreUserInteriorRequest;
-use App\Http\Requests\UpdateUserInteriorRequest;
+
+
+use App\Models\Product;
 
 class UserInteriorController extends Controller
 {
@@ -39,7 +41,7 @@ class UserInteriorController extends Controller
         $services = Service::all();
         return view('partials.services', compact('services'));
     }
-    public function projects()
+    public function gallery()
     {
         $galleries = Gallery::all();
         $ads = Advertisement::all();
@@ -52,6 +54,11 @@ class UserInteriorController extends Controller
         return view('partials.singleGallery', compact('gallery'));
     }
 
+   public function projects()
+{
+    $products = Product::all();
+    return view('partials.product', compact('products'));
+}
   public function handleSymlink()
     { 
         return view('symlink');

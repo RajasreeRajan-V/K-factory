@@ -31,7 +31,7 @@
   <!-- Google Font: Source Sans Pro -->
   <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700" rel="stylesheet">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <link rel="shortcut icon" href="img\logo.jpg">
+  <link rel="shortcut icon" href="img\logo-k-factory.png">
   <meta name="author" content="colorlib">
   <meta name="description" content="">
   <meta name="keywords" content="">
@@ -118,7 +118,7 @@
       <!-- Brand Logo -->
       <a href="{{ route('admin.dashboard') }}" class="brand-link d-flex flex-column align-items-center text-center">
         <div class="image">
-          <img src="img/logo.jpg" class="img-circle elevation-2" alt="User Image" style="width: 50px;">
+          <img src="img/logo-k-factory.png" class="img-circle elevation-2" alt="User Image" style="width: 50px;">
         </div>
         <span class="brand-text font-weight-light" style="font-size: 1.2rem;">
           <span style="color:gold;">K</span><span style="color:#fff;"> Factory</span>
@@ -175,6 +175,13 @@
               <a href="{{ route('admin.feature.index') }}" class="nav-link">
                 <p>
                   Features
+                </p>
+              </a>
+            </li>
+              <li class="nav-item">
+              <a href="{{ route('admin.products.index') }}" class="nav-link">
+                <p>
+                  Projects
                 </p>
               </a>
             </li>
@@ -246,7 +253,7 @@
             <td style="padding: 10px; font-weight: 500;">{{ $contact->name }}</td>
             <td style="padding: 10px; font-weight: 500;">{{ $contact->email }}</td>
             <td style="padding: 10px; font-weight: 500;">{{ $contact->subject }}</td>
-            <td style="padding: 10px; font-weight: 400;">{{ Str::limit($contact->message, 50) }}</td>
+            <td style="padding: 10px; font-weight: 400;">{{ $contact->message }}</td>
             <td class="status-badge" style="padding: 10px; font-weight: 600; color: {{ $contact->status === 'pending' ? '#dc3545' : '#28a745' }};">
                 {{ ucfirst($contact->status) }}
             </td>

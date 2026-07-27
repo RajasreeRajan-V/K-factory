@@ -2,7 +2,7 @@
 <html lang="zxx" class="no-js">
 <head>
 	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-	<link rel="shortcut icon" href="{{asset('img\logo.jpg')}}">
+	<link rel="shortcut icon" href="{{asset('img\logo-k-factory.png')}}">
 	<meta name="author" content="colorlib">
 	<meta name="description" content="">
 	<meta name="keywords" content="">
@@ -23,84 +23,130 @@
 </head>
 
 <body>
-	<header id="header" id="home">
-		<div class="header-top">
-			<div class="container">
-				<div class="row">
-					<div class="col-lg-6 col-sm-6 col-4 header-top-left no-padding"
-						style="display:flex; align-items:center; gap:20px;">
+	 <div id="preloader">
+    <div class="preloader-inner">
+        <div class="preloader-ring"></div>
+        <div class="preloader-ring ring-2"></div>
+        <div class="preloader-dot"></div>
+    </div>
+</div>
+<div class="section-underline"></div>
+	   <header id="header" id="home">
 
-						<a href="tel:+919895933476"
-							style="text-decoration:none; color:#f5efef; font-family:'Poppins', sans-serif;">
-							📞 +91 98959 33476
-						</a>
+        {{-- TOP INFO BAR --}}
+        <div class="header-top">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 col-sm-6 col-4 header-top-left no-padding"
+                        style="display:flex; align-items:center; gap:20px;">
+                        <a href="tel:+919061701937" class="hdr-contact">
+                                <span class="hdr-ico"><i class="fas fa-phone-alt"></i></span>
+                                <span>+91 906 170 1937</span>
+                            </a>
+                        <a href="https://wa.me/919061701937" target="_blank" class="hdr-contact hdr-wa">
+                            <span class="hdr-ico">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </span>
+                            <span>+91 90617 01937</span>
+                        </a>
+                    </div>
+                    <div class="col-lg-6 col-sm-6 col-8 header-top-right no-padding">
+                        <ul>
+                            <li>
+                                <a href="https://wa.me/919061701937" target="_blank" class="hdr-social"
+                                    aria-label="WhatsApp">
+                                    <i class="fab fa-whatsapp"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://m.facebook.com/61552164827845/" class="hdr-social facebook"
+                                    aria-label="Facebook">
+                                    <i class="fa fa-facebook"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.instagram.com/kfactory_interiors?utm_source=qr&igsh=c3QxcW5mNGV6N2k0"
+                                    class="hdr-social" aria-label="Instagram">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                            </li>
 
-						<a href="https://wa.me/919061701937" target="_blank"
-							style="display:flex; align-items:center; gap:8px; text-decoration:none; color:#25D366; font-family:'Poppins', sans-serif;">
-							<i class="fab fa-whatsapp" style="font-size:20px;"></i>
-							<span>+91 90617 01937</span>
-						</a>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
 
-					</div>
+        {{-- MAIN NAVBAR --}}
+        <div class="container main-menu">
+            <div class="row align-items-center justify-content-between d-flex">
 
-					<div class="col-lg-6 col-sm-6 col-8 header-top-right no-padding">
-						<ul>
-							<li><a href="https://m.facebook.com/61552164827845/"><i class="fa fa-facebook"></i></a></li>
-							<li><a href="https://www.instagram.com/k_factory_2022?igsh=MTZheDltdjZzN2x5cQ=="><i
-										class="fab fa-instagram"></i></a></li>
-						</ul>
-					</div>
-				</div>
-			</div>
-		</div>
-		<div class="container main-menu">
-			<div class="row align-items-center justify-content-between d-flex">
-				<div id="logo">
-					<a href="{{ route('welcome') }}"
-						style="display:flex; align-items:center; text-decoration:none; gap:10px;">
-						<img src="{{asset('img/logo.jpg')}}" alt="Logo" title="Logo" width="50" height="50"
-							style="border-radius:50%; box-shadow:0 2px 6px rgba(0,0,0,0.3);" />
+                <div id="logo">
+                    <a href="{{ route('welcome') }}" class="kf-logo-link">
+                        <a href="{{ route('welcome') }}"
+                            style="display:flex; align-items:center; text-decoration:none; gap:10px;">
+                            <div
+                                style="
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    overflow:hidden;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+">
+                                <img src="{{ asset('img/logo-k-factory.png') }}" alt="Logo"
+                                    style="
+            width:100%;
+            height:100%;
+            object-fit:cover;
+         ">
+                            </div>
+                            <div>
+                                <div class="kf-logo-name">
+                                    <span class="kf-k">K</span><span class="kf-rest"> Factory</span>
+                                </div>
+                                <p class="kf-logo-sub">Commercial &amp; Residential Interiors</p>
+                            </div>
+                        </a>
+                </div>
 
-						<div>
-							<h2
-								style="margin:0; font-size:18px; font-weight:500; font-family: 'Poppins', sans-serif; letter-spacing:1px; text-shadow: 1px 1px 3px black;">
-								<span style="color:gold;">K</span><span style="color:#fff;"> Factory</span>
-							</h2>
-							<p
-								style="margin:0; font-size:12px; color:#ddd; font-family: 'Roboto', sans-serif; letter-spacing:0.5px;">
-								Commercial & Residential Interior Solutions
-							</p>
-						</div>
-					</a>
-				</div>
-				<nav id="nav-menu-container">
+                <nav id="nav-menu-container">
                     <ul class="nav-menu">
-                        <li class="menu-active"><a href="{{ route('welcome') }}">Home</a></li>
-                        <li><a href="{{ route('about') }}">About</a></li>
+                        <li><a href="{{ route('welcome') }}">Home</a></li>
+                        <li  class="menu-active"><a href="{{ route('about') }}">About</a></li>
                         <li><a href="{{ route('services') }}">Services</a></li>
-                        <li><a href="{{ route('projects') }}">Gallery</a></li>
-                        <li><a href="{{ route('contact.index') }}">Contact</a></li>
+						 <li><a href="{{ route('projects') }}">Projects</a></li>
+                        <li><a href="{{ route('gallery') }}">Gallery</a></li>
+                        <li><a href="{{ route('contact.index') }}" class="nav-cta-btn">Contact</a></li>
                     </ul>
-                </nav><!-- #nav-menu-container -->
-			</div>
-		</div>
-	</header><!-- #header -->
+                </nav>
 
+            </div>
+        </div>
+    </header>
 	<!-- start banner Area -->
-	<section class="banner-area relative" id="home">
-		<div class="overlay overlay-bg"></div>
-		<div class="container">
-			<div class="row d-flex align-items-center justify-content-center">
-				<div class="about-content col-lg-12">
-					<h1 class="text-white">
-						About Us
-					</h1>
-					<p class="text-white link-nav"><a href="{{ route('welcome') }}">Home </a> <span
-							class="lnr lnr-arrow-right"></span> <a href="{{ route('about') }}"> About Us</a></p>
-				</div>
-			</div>
-		</div>
-	</section>
+	<!-- start banner Area -->
+<section class="banner-area relative" id="home">
+    <div class="overlay overlay-bg"></div>
+    <div class="container" style="position: relative; z-index: 2;">
+        <div class="row d-flex align-items-center justify-content-center">
+            <div class="about-content col-lg-12 text-center">
+                <div class="glass-box">
+                    <h1 class="project-title">About Us</h1>
+                    <br>
+
+                    <p class="text-white link-nav">
+                        <a href="{{ route('welcome') }}">Home</a>
+                        <span class="lnr lnr-arrow-right"></span>
+                        <a href="{{ route('about') }}">About Us</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- End banner Area -->
 	<!-- End banner Area -->
 
 	<!-- Start about-video Area -->
@@ -193,7 +239,7 @@
 							<li><a href="{{ route('services') }}" style="color: #96004B;">
 									<i class="fas fa-tools" style="margin-right: 12px;"></i>Our Services
 								</a></li>
-							<li><a href="{{ route('projects') }}" style="color: #96004B;">
+							<li><a href="{{ route('gallery') }}" style="color: #96004B;">
 									<i class="fas fa-images" style="margin-right: 12px;"></i>Projects
 								</a></li>
 							<li><a href="{{ route('contact.index') }}" style="color: #96004B;">
@@ -207,7 +253,7 @@
 						<h6>Contact</h6>
 						<div class="d-flex flex-column gap-2 mt-2">
 							<a href="tel:+919895933476" class="d-flex align-items-center gap-2"
-								style="color:#333; text-decoration:none;">
+								style="color:#f8f8f8; text-decoration:none;">
 								<i class="fa fa-phone" style="font-size:18px;"></i>
 								+91 98959 33476
 							</a>

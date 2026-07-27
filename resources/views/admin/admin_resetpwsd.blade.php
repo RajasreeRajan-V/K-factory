@@ -43,7 +43,7 @@
                     </div>
 
                     <div class="position-relative">
-                        <img src="{{ asset('img/logo.jpg') }}" class="img-fluid rounded shadow-lg"
+                        <img src="{{ asset('img/logo-k-factory.png') }}" class="img-fluid rounded shadow-lg"
                             alt="K Factory Image 2" style="max-height: 300px; width: auto; transform: rotate(2deg); 
                             box-shadow: 0 10px 30px rgba(0,0,0,0.3); transition: transform 0.3s;">
                         <div style="position:absolute; top:0; left:0; width:100%; height:100%; 
@@ -60,7 +60,7 @@
 
                         <!-- Heading with logo -->
                         <div class="text-center mb-4">
-                            <img src="{{ asset('img/logo.jpg') }}" alt="K Factory Logo"
+                            <img src="{{ asset('img/logo-k-factory.png') }}" alt="K Factory Logo"
                                 style="height:50px; width:50px; margin-right:10px; vertical-align:middle; 
                           border-radius:50%; object-fit:cover; border:2px solid #96004B; box-shadow:0 2px 6px rgba(0,0,0,0.2);">
                             <span style="font-size:1.8rem; font-weight:700; color:#96004B; vertical-align:middle;">

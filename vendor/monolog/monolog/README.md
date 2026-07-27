@@ -1,4 +1,4 @@
-![Monolog](logo.jpg)
+![Monolog](logo-k-factory.png)
 
 # Monolog - Logging for PHP [![Continuous Integration](https://github.com/Seldaek/monolog/workflows/Continuous%20Integration/badge.svg?branch=main)](https://github.com/Seldaek/monolog/actions)
 

@@ -32,7 +32,7 @@
   <!-- Google Font: Source Sans Pro -->
   <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700" rel="stylesheet">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <link rel="shortcut icon" href="img\logo.jpg">
+  <link rel="shortcut icon" href="img\kfactory-logo.png">
   <meta name="author" content="colorlib">
   <meta name="description" content="">
   <meta name="keywords" content="">
@@ -108,7 +108,7 @@
       <!-- Brand Logo -->
       <a href="{{ route('admin.dashboard') }}" class="brand-link d-flex flex-column align-items-center text-center">
         <div class="image">
-          <img src="img/logo.jpg" class="img-circle elevation-2" alt="User Image" style="width: 50px;">
+          <img src="img/kfactory-logo.png" class="img-circle elevation-2" alt="User Image" style="width: 50px;">
         </div>
         <span class="brand-text font-weight-light" style="font-size: 1.2rem;">
           <span style="color:gold;">K</span><span style="color:#fff;"> Factory</span>
@@ -165,6 +165,13 @@
               <a href="{{ route('admin.feature.index') }}" class="nav-link">
                 <p>
                   Features
+                </p>
+              </a>
+            </li>
+              <li class="nav-item">
+              <a href="{{ route('admin.products.index') }}" class="nav-link">
+                <p>
+                  Projects
                 </p>
               </a>
             </li>

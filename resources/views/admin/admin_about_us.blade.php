@@ -91,7 +91,7 @@
       <!-- Brand Logo -->
       <a href="{{ route('admin.dashboard') }}" class="brand-link d-flex flex-column align-items-center text-center">
         <div class="image">
-          <img src="img/logo.jpg" class="img-circle elevation-2" alt="User Image" style="width: 50px;">
+          <img src="img/logo-k-factory.png" class="img-circle elevation-2" alt="User Image" style="width: 50px;">
         </div>
         <span class="brand-text font-weight-light" style="font-size: 1.2rem;">
           <span style="color:gold;">K</span><span style="color:#fff;"> Factory</span>
@@ -152,6 +152,13 @@
               </a>
             </li>
             <li class="nav-item">
+              <a href="{{ route('admin.products.index') }}" class="nav-link">
+                <p>
+                  Projects
+                </p>
+              </a>
+            </li>
+            <li class="nav-item">
               <a href="{{ route('admin.ads.index') }}" class="nav-link">
                 <p>
                   Advertisement
@@ -192,8 +199,8 @@
 
 
       <div style="text-align: right; margin: 0px 10px 10px 10px; gap:10px;">
-        <a href="#" class="primary-btn header-btn text-uppercase mt-10" style="color: #c6b069;" data-bs-toggle="modal"
-          data-bs-target="#createModal">+ Create About Us</a>
+        {{-- <a href="#" class="primary-btn header-btn text-uppercase mt-10" style="color: #c6b069;" data-bs-toggle="modal"
+          data-bs-target="#createModal">+ Create About Us</a> --}}
         <a href="{{ route('admin.about-us.edit', $aboutUs->id) }}" class="primary-btn header-btn text-uppercase mt-10"
           style="color: #c6b069;" data-bs-toggle="modal" data-bs-target="#editModal">✎ Edit About Us</a>
       </div>

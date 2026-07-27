@@ -10,7 +10,7 @@ The sidebar used in this page to the left provides an example of what your sideb
   <aside class="main-sidebar sidebar-dark-primary elevation-4">
     <!-- Brand Logo -->
 <a href="{{ route('welcome') }}" class="brand-link d-flex align-items-center">
-    <img src="img/logo.jpg" 
+    <img src="img/kfactory-logo.png" 
         alt="K Factory Logo" 
         class="brand-image elevation-3"
         style="border-radius: 50%; width:40px; height:40px; object-fit:cover; opacity:0.8;">

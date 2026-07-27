@@ -12,21 +12,27 @@ class ContactsUsController
      * Display a listing of the resource.
      */
     public function index(Request $request)
-    {
-     $query = Contact::query();
+{
+    $query = Contact::query();
 
-    if ($request->has('search') && !empty($request->search)) {
+    if ($request->filled('search')) {
         $search = $request->search;
-        $query->where('name', 'like', "%{$search}%")
+
+        $query->where(function ($q) use ($search) {
+            $q->where('name', 'like', "%{$search}%")
               ->orWhere('email', 'like', "%{$search}%")
               ->orWhere('subject', 'like', "%{$search}%")
               ->orWhere('message', 'like', "%{$search}%");
+        });
     }
 
-    $contacts = $query->latest()->paginate(10);
+    // 10 records per page and preserve query string
+    $contacts = $query->latest()
+                      ->paginate(10)
+                      ->withQueryString();
 
     return view('admin.admin_contactUs', compact('contacts'));
-    }
+}
 
     /**
      * Show the form for creating a new resource.
