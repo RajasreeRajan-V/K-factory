@@ -1,0 +1,414 @@
+/* =============================================
+   CHAT ICON — lives inside the social group
+============================================= */
+.chat-icon {
+  cursor: pointer;
+  width: 52px;
+  height: 52px;
+  z-index: 1000;
+  transition: transform 0.3s ease;
+  position: relative;
+  bottom: unset;
+  right: unset;
+}
+.chat-icon:hover {
+  transform: scale(1.1);
+}
+
+#chatIcon iframe {
+  pointer-events: none;
+  width: 130%;
+  height: 130%;
+  transform: translate(-10%, -10%);
+  border: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* Chat icon shares float-icon base styles */
+.float-chat {
+  background: #96004B;
+  overflow: visible;
+}
+
+/* =============================================
+   BACKGROUND OVERLAY
+============================================= */
+.chat-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+  z-index: 1500;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* =============================================
+   CHAT MODAL
+============================================= */
+.chat-modal {
+  display: none;
+  position: fixed;
+  bottom: 120px;
+  right: 80px;
+  left: unset;
+  z-index: 2000;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.chat-modal-content {
+  background: #fff;
+  border-radius: 15px;
+  width: 350px;
+  height: auto;
+  max-height: 520px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  animation: slideUp 0.4s ease-in-out;
+  position: relative;
+}
+
+/* =============================================
+   CLOSE BUTTON
+============================================= */
+.chat-close {
+  position: absolute;
+  top: 8px;
+  right: 15px;
+  font-size: 22px;
+  cursor: pointer;
+  color: #555;
+  transition: color 0.2s ease;
+}
+.chat-close:hover {
+  color: #000;
+}
+
+/* =============================================
+   CHAT BODY
+============================================= */
+.chat-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 20px;
+  min-height: 0;
+}
+
+/* =============================================
+   MESSAGES CONTAINER
+============================================= */
+.chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-right: 8px;
+  min-height: 80px;
+  max-height: 380px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.chat-messages::-webkit-scrollbar {
+  display: none;
+}
+
+/* =============================================
+   MESSAGES
+============================================= */
+.message {
+  max-width: 80%;
+  padding: 10px 14px;
+  border-radius: 15px;
+  animation: fadeIn 0.4s ease-in-out;
+  word-wrap: break-word;
+}
+
+.message.bot {
+  background: #f1f1f1;
+  color: #333;
+  align-self: flex-start;
+  border-bottom-left-radius: 5px;
+}
+.message.user {
+  background: #96004B;
+  color: white;
+  align-self: flex-end;
+  border-bottom-right-radius: 5px;
+}
+
+/* =============================================
+   INPUT AREA
+============================================= */
+.chat-input-area {
+  display: flex;
+  align-items: center;
+  border-top: 1px solid #ddd;
+  padding-top: 10px;
+  margin-top: auto;
+}
+.chat-input-area input {
+  flex: 1;
+  border: none;
+  padding: 10px;
+  border-radius: 20px;
+  background: #f7f7f7;
+  outline: none;
+}
+.chat-input-area button {
+  background: #96004B;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  margin-left: 10px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.chat-input-area button:hover {
+  background: #7a003d;
+}
+
+/* =============================================
+   TYPING DOTS
+============================================= */
+.typing {
+  display: inline-flex;
+  gap: 4px;
+  align-items: center;
+}
+.dot {
+  width: 6px;
+  height: 6px;
+  background: #96004B;
+  border-radius: 50%;
+  animation: blink 1.2s infinite ease-in-out;
+}
+.dot:nth-child(2) { animation-delay: 0.2s; }
+.dot:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes blink {
+  0%, 80%, 100% { opacity: 0.3; transform: scale(1); }
+  40%           { opacity: 1;   transform: scale(1.2); }
+}
+
+/* =============================================
+   QUICK OPTION BUTTONS
+============================================= */
+.bot-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+.opt-btn {
+  background: #96004B;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.opt-btn:hover {
+  background: #7a003d;
+}
+
+/* =============================================
+   LINKS IN BOT MESSAGES
+============================================= */
+.message.bot a {
+  color: #96004B;
+  text-decoration: none;
+  font-weight: 500;
+}
+.message.bot a:hover {
+  text-decoration: underline;
+}
+
+/* =============================================
+   ANIMATIONS
+============================================= */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes slideUp {
+  from { transform: translateY(40px); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+
+/* =============================================
+   FLOATING SOCIAL ICONS — DESKTOP (RIGHT)
+============================================= */
+.floating-social-left {
+  position: fixed;
+  bottom: 30px;
+  right: 20px;
+  left: unset;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  z-index: 9999;
+}
+
+.float-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 24px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.25s ease;
+}
+.float-icon:hover {
+  transform: scale(1.12);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.28);
+}
+
+/* WhatsApp */
+.float-wa { background: #25D366; color: #fff; }
+.float-wa:hover { color: #fff; }
+
+/* Instagram */
+.float-ig {
+  background: radial-gradient(circle at 30% 110%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+  color: #fff;
+}
+.float-ig:hover { color: #fff; }
+
+/* Toggle button — hidden on desktop, shown on mobile */
+.social-toggle-btn {
+  display: none;
+}
+
+/* =============================================
+   TABLET (max 768px)
+============================================= */
+@media (max-width: 768px) {
+
+  /* Chat modal */
+  .chat-modal {
+    bottom: 220px;
+    left: 8px;
+    right: 8px;
+  }
+  .chat-modal-content {
+    width: 92vw;
+    max-height: 75vh;
+  }
+
+  /* Social container */
+  .floating-social-left {
+    bottom: 20px;
+    right: 12px;
+    left: unset;
+    gap: 10px;
+  }
+
+  /* Hide social icons by default on mobile */
+  .floating-social-left .float-icon {
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(8px);
+  }
+
+  /* Show icons when container is expanded */
+  .floating-social-left.expanded .float-icon {
+    opacity: 1;
+    pointer-events: all;
+    transform: translateY(0);
+  }
+
+  /* Show toggle button on mobile */
+  .social-toggle-btn {
+    display: flex;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #96004B;
+    color: #fff;
+    border: none;
+    font-size: 18px;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease, background 0.2s ease;
+    order: 99;
+    flex-shrink: 0;
+  }
+  .social-toggle-btn:hover {
+    background: #7a003d;
+  }
+
+  /* Rotate + to × when expanded */
+  .floating-social-left.expanded .social-toggle-btn {
+    transform: rotate(45deg);
+    background: #7a003d;
+  }
+
+  .float-icon {
+    width: 44px;
+    height: 44px;
+    font-size: 20px;
+  }
+
+  .chat-icon {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+/* =============================================
+   MOBILE (max 480px)
+============================================= */
+@media (max-width: 480px) {
+
+  .chat-modal {
+    bottom: 210px;
+    left: 8px;
+    right: 8px;
+  }
+  .chat-modal-content {
+    width: 95vw;
+    max-height: 78vh;
+  }
+
+  .floating-social-left {
+    bottom: 15px;
+    right: 10px;
+    left: unset;
+    gap: 8px;
+  }
+
+  .social-toggle-btn {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+
+  .float-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+
+  .chat-icon {
+    width: 40px;
+    height: 40px;
+  }
+}
